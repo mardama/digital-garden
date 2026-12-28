@@ -1,6 +1,6 @@
 baseURL = "https://digital-garden.pages.dev/"
 languageCode = "zh-CN"
-title = "james 的数字花园"
+title = "a little"
 [markup.goldmark.renderer]
   unsafe = true
 [params]
