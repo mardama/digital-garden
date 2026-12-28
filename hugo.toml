@@ -1,0 +1,7 @@
+baseURL = "https://digital-garden.pages.dev/"
+languageCode = "zh-CN"
+title = "james 的数字花园"
+[markup.goldmark.renderer]
+  unsafe = true
+[params]
+  description = "健身、氢能、吃喝、玩乐——按主题生长、持续修订的个人笔记"
