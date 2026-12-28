@@ -1,4 +1,4 @@
-# james 的数字花园（Hugo 数字花园）
+# a little（Hugo 数字花园）
 
 四板块：健身 `content/fitness/`、氢能 `content/hydrogen/`、吃喝 `content/food/`、玩乐 `content/fun/`（Personal Agent 笔记在 `content/fun/personal-agent/` 子主题下）。
 
