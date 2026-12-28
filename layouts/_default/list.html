@@ -1,0 +1,16 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ range .Sections.ByWeight }}
+<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+<p class="meta">{{ .Params.description }}</p>
+<ul>
+{{ range .RegularPagesRecursive.ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="meta">{{ .Date.Format "2006-01-02" }}</span></li>{{ end }}
+</ul>
+{{ end }}
+{{ with .RegularPages }}
+<ul>
+{{ range .ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="meta">{{ .Date.Format "2006-01-02" }}</span></li>{{ end }}
+</ul>
+{{ end }}
+{{ end }}
