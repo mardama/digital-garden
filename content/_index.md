@@ -1,5 +1,5 @@
 ---
-title: "james 的数字花园"
+title: "a little"
 date: 2026-12-28
 ---
 
